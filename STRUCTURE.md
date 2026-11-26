@@ -36,7 +36,7 @@ Every commit is dated 12:00 Asia/Beirut on the day its text took effect, and car
 
 ## المصدر · Source
 
-The texts are those of the Centre for Research and Studies in Legal Informatics of the Lebanese University (legallaw.ul.edu.lb), copied from its structured copy on Hugging Face (`taktekhq/lebanese-legislation`); every commit's `Source-copy:` trailer names the dataset revision. The `Source:` trailer is the text's page on legallaw.ul.edu.lb.
+The texts are those of the Centre for Research and Studies in Legal Informatics of the Lebanese University (legallaw.ul.edu.lb), copied from its structured copy on Hugging Face (`taktekhq/lebanese-legislation`); every commit's `Source-copy:` trailer names the dataset revision. The `Source:` trailer is the text's page on legallaw.ul.edu.lb, the host the dataset was copied from (its pages were fetched in September-October 2026). **Correction (2026-11-26):** that host now answers 404; the same pages, with the same ids, are at **legiliban.ul.edu.lb**: replace `https://legallaw.ul.edu.lb/` with `https://legiliban.ul.edu.lb/` (`Law.aspx?lawId=<id>` for a text's record, `LawView.aspx?opt=view&LawID=<id>` for its text, `ViewRulePage.aspx?ID=<id>` for a ruling). The trailers are left as written.
 
 ## التاريخ · History
 

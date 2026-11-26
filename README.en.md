@@ -11,7 +11,7 @@ The law of Lebanon as a git history: one file per provision, one commit per vers
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Lebanon's national law, which global-law reads at `lebanon/national/acts/`.
 
-**What is in it now:** the Constitution (102 articles) and three codes, each in one version: the Code of Obligations and Contracts (1,106 articles), the Land Commerce Code (711 articles, 44 of them added as bis) and the Penal Code (786 articles, 14 of them added later); with the preamble and headings, 3,339 provisions. No other law, regulation, treaty or court decision is here yet. Each act's `README.md` lists its provisions ([`constitution/README.md`](constitution/README.md)); [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
+**What is in it now:** the Constitution and 25 main codes (`القوانين-الأساسية/`), each one whole text with its dated versions since enactment (the Constitution and three codes also as one file per article); 85,769 other texts: laws, legislative decrees, decrees, decisions, High Commissioner's decisions and circulars, each with its versions; and 43,723 rulings of 12 courts (`الأحكام/`); 132,057 commits in all. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; each split code's `README.md` lists its provisions ([`الدستور/README.md`](الدستور/README.md)); [`REPRODUCE.md`](REPRODUCE.md) says how the first files were made.
 
 Each act is a folder with one file per provision: `الدستور/art-001.md` is Article 1 (المادة 1) of the Constitution; the codes are in `القوانين-الأساسية/<name>/`. [`STRUCTURE.md`](STRUCTURE.md) sets out every folder.
 
@@ -64,11 +64,11 @@ No version is credited to a law yet. Each is the "oldest version available", cre
 
 ## What it does not show
 
-- **Amendment history.** Each act is one consolidated text, so the amendments made since 1926, 1932, 1942 and 1943 are in it but not as commits of their own, and no earlier text is here.
+- **Wording the source does not give.** Where the source does not give an article's wording before an amendment, that version shows "[نص المادة في هذه النسخة غير متوفر في المصدر]" (wording not available in the source); amendments whose amending text or day cannot be identified are not included. The per-article files of the Constitution and the first three codes hold one version.
 - **The amending laws' own texts**, and any amendment the Council's notes do not name (such as the 2004 amendment of art. 49) that its text does not reflect.
 - **The French text** of the Constitution and the codes.
 - **Gaps in the source.** Article 1106 of the Code of Obligations and Contracts is not in the Lebanese University's text and has no file; article 335 of the Penal Code is printed there twice with different texts, and both are kept.
-- **Every other Lebanese law**, regulations, treaties and case law. None yet.
+- **Left out of the source:** "علم وخبر" notices, communiqués and reports (not legal texts), the dataset's machine readings of Gazette scans, texts with no day in the source, and rulings in personal-status, family, juvenile and sexual-offence cases.
 
 ## Sources
 
@@ -76,7 +76,7 @@ No version is credited to a law yet. Each is the "oldest version available", cre
 | --- | --- | --- | --- |
 | [Constitutional Council of Lebanon](https://www.cc.gov.lb) (المجلس الدستوري) | Official site: the Constitution, in Arabic | no, the current text | With notes naming each amending constitutional law; read on 29 October 2026 |
 | [Legal Informatics Center of the Lebanese University](https://legiliban.ul.edu.lb) (المركز اللبناني للمعلوماتية القانونية) | The three codes, in Arabic and French | no, one consolidated text | With notes naming each amending law; Arabic kept; read on 30 October 2026 |
-| [Centre for Research and Studies in Legal Informatics, Lebanese University](https://legallaw.ul.edu.lb) (مركز الأبحاث والدراسات في المعلوماتية القانونية), through its structured copy [taktekhq/lebanese-legislation](https://huggingface.co/datasets/taktekhq/lebanese-legislation) on Hugging Face | Laws, decrees, decisions and court rulings, in Arabic | yes: dated amendment versions where the source gives them | Every commit names the dataset revision it was copied from |
+| [Centre for Research and Studies in Legal Informatics, Lebanese University](https://legiliban.ul.edu.lb) (مركز الأبحاث والدراسات في المعلوماتية القانونية), through its structured copy [taktekhq/lebanese-legislation](https://huggingface.co/datasets/taktekhq/lebanese-legislation) on Hugging Face | Laws, decrees, decisions and court rulings, in Arabic | yes: dated amendment versions where the source gives them | Every commit names the dataset revision it was copied from |
 
 ## Licence
 
