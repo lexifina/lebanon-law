@@ -4,4 +4,6 @@ Changes made by Lexifina: the text was converted to one Markdown file per provis
 
 The codes listed in the README are official legislation published by the Legal Informatics Center of the Lebanese University (https://legiliban.ul.edu.lb), which states no licence for them; they are reproduced with this attribution. The Lebanese University does not endorse this repository.
 
+The laws, decrees, decisions and court rulings added from November 2026 are official texts published by the Centre for Research and Studies in Legal Informatics of the Lebanese University (https://legallaw.ul.edu.lb), copied through the Hugging Face dataset taktekhq/lebanese-legislation (https://huggingface.co/datasets/taktekhq/lebanese-legislation, Taktek LLC), which adds no rights of its own and asks that the Centre be credited: "Source: Centre for Research and Studies in Legal Informatics, Lebanese University." The Centre states no licence; the texts are reproduced with this attribution. Neither the Lebanese University nor Taktek endorses this repository.
+
 Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/

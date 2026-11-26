@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** the Constitution (102 articles) and three codes, each in one version: the Code of Obligations and Contracts (1,106 articles), the Land Commerce Code (711 articles, 44 of them added as bis) and the Penal Code (786 articles, 14 of them added later); with the preamble and headings, 3,339 provisions. No other law, regulation, treaty or court decision is here yet. Each act's `README.md` lists its provisions ([`constitution/README.md`](constitution/README.md)); [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
 
-Each act is a folder with one file per provision: `constitution/art-001.md` is Article 1 (المادة 1) of the Constitution; the other acts are `obligations-and-contracts/`, `commerce/` and `penal-code/`.
+Each act is a folder with one file per provision: `الدستور/art-001.md` is Article 1 (المادة 1) of the Constitution; the codes are in `القوانين-الأساسية/<name>/`. [`STRUCTURE.md`](STRUCTURE.md) sets out every folder.
 
 The text is in Arabic, the official language (Constitution, art. 11), as the sources print it; the French text printed beside each article of the codes is not kept. An English translation is not part of this record.
 
@@ -21,9 +21,9 @@ The text is in Arabic, the official language (Constitution, art. 11), as the sou
 
 | Question | Command |
 | --- | --- |
-| Every change to Article 1 of the Constitution | `git log -p --word-diff -- constitution/art-001.md` |
-| Which act wrote each line of Article 1? | `git blame constitution/art-001.md` |
-| Every version of the Constitution, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- constitution ":^constitution/README.md"` |
+| Every change to Article 1 of the Constitution | `git log -p --word-diff -- الدستور/art-001.md` |
+| Which act wrote each line of Article 1? | `git blame الدستور/art-001.md` |
+| Every version of the Constitution, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- الدستور ":^الدستور/README.md"` |
 | Article 1 as in force on 1 January 2026 | `python tools/on.py 2026-01-01 constitution art-001` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -76,6 +76,7 @@ No version is credited to a law yet. Each is the "oldest version available", cre
 | --- | --- | --- | --- |
 | [Constitutional Council of Lebanon](https://www.cc.gov.lb) (المجلس الدستوري) | Official site: the Constitution, in Arabic | no, the current text | With notes naming each amending constitutional law; read on 29 October 2026 |
 | [Legal Informatics Center of the Lebanese University](https://legiliban.ul.edu.lb) (المركز اللبناني للمعلوماتية القانونية) | The three codes, in Arabic and French | no, one consolidated text | With notes naming each amending law; Arabic kept; read on 30 October 2026 |
+| [Centre for Research and Studies in Legal Informatics, Lebanese University](https://legallaw.ul.edu.lb) (مركز الأبحاث والدراسات في المعلوماتية القانونية), through its structured copy [taktekhq/lebanese-legislation](https://huggingface.co/datasets/taktekhq/lebanese-legislation) on Hugging Face | Laws, decrees, decisions and court rulings, in Arabic | yes: dated amendment versions where the source gives them | Every commit names the dataset revision it was copied from |
 
 ## Licence
 
