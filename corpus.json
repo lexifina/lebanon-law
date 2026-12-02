@@ -1,0 +1,17 @@
+{
+ "corpus": "lb/national/acts",
+ "path": "lebanon/national/acts",
+ "acts": 4,
+ "future_branch": "future",
+ "publisher": "Constitutional Council of Lebanon (cc.gov.lb)",
+ "name": "Lebanon",
+ "code": "LB",
+ "language": "ar",
+ "coverage": "4 acts, 4 dated versions from 1990-09-21 to 2022-01-13; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1990-09-21",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Constitutional Council of Lebanon (cc.gov.lb).",
+ "in_force_trailer": "In-force"
+}
