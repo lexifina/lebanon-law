@@ -6,4 +6,13 @@ The codes listed in the README are official legislation published by the Legal I
 
 The laws, decrees, decisions and court rulings added from November 2026 are official texts published by the Centre for Research and Studies in Legal Informatics of the Lebanese University (https://legallaw.ul.edu.lb), copied through the Hugging Face dataset taktekhq/lebanese-legislation (https://huggingface.co/datasets/taktekhq/lebanese-legislation, Taktek LLC), which adds no rights of its own and asks that the Centre be credited: "Source: Centre for Research and Studies in Legal Informatics, Lebanese University." The Centre states no licence; the texts are reproduced with this attribution. Neither the Lebanese University nor Taktek endorses this repository.
 
+Court rulings added from December 2026 (الأحكام/): rulings the Centre for Research and Studies in Legal Informatics of the
+Lebanese University lists on its site (https://legiliban.ul.edu.lb) beyond the dataset copy are read
+from the Centre's own ruling pages, with the same attribution and no licence stated; decisions of the
+Constitutional Council not held from the Centre are the text layer of the decision PDFs the Council
+publishes on https://www.cc.gov.lb, official texts reproduced with attribution (the Council states no
+licence). Spacing is normalised; the wording is unchanged. Rulings in personal-status, family,
+juvenile, sexual-offence, health and asylum cases are not published. Neither the Lebanese University
+nor the Constitutional Council endorses this repository.
+
 Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/

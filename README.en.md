@@ -11,7 +11,7 @@ The law of Lebanon as a git history: one file per provision, one commit per vers
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Lebanon's national law, which global-law reads at `lebanon/national/acts/`.
 
-**What is in it now:** the Constitution and 25 main codes (`القوانين-الأساسية/`), each one whole text with its dated versions since enactment (the Constitution and three codes also as one file per article); 85,769 other texts: laws, legislative decrees, decrees, decisions, High Commissioner's decisions and circulars, each with its versions; and 43,723 rulings of 12 courts (`الأحكام/`); 132,057 commits in all. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; each split code's `README.md` lists its provisions ([`الدستور/README.md`](الدستور/README.md)); [`REPRODUCE.md`](REPRODUCE.md) says how the first files were made.
+**What is in it now:** the Constitution and 25 main codes (`القوانين-الأساسية/`), each one whole text with its dated versions since enactment (the Constitution and three codes also as one file per article); 85,769 other texts: laws, legislative decrees, decrees, decisions, High Commissioner's decisions and circulars, each with its versions; and 43,984 rulings of 12 courts (`الأحكام/`); 132,057 commits in all. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; each split code's `README.md` lists its provisions ([`الدستور/README.md`](الدستور/README.md)); [`REPRODUCE.md`](REPRODUCE.md) says how the first files were made.
 
 Each act is a folder with one file per provision: `الدستور/art-001.md` is Article 1 (المادة 1) of the Constitution; the codes are in `القوانين-الأساسية/<name>/`. [`STRUCTURE.md`](STRUCTURE.md) sets out every folder.
 
