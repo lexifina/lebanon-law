@@ -9,8 +9,9 @@ The laws, decrees, decisions and court rulings added from November 2026 are offi
 Court rulings added from December 2026 (الأحكام/): rulings the Centre for Research and Studies in Legal Informatics of the
 Lebanese University lists on its site (https://legiliban.ul.edu.lb) beyond the dataset copy are read
 from the Centre's own ruling pages, with the same attribution and no licence stated; decisions of the
-Constitutional Council not held from the Centre are the text layer of the decision PDFs the Council
-publishes on https://www.cc.gov.lb, official texts reproduced with attribution (the Council states no
+Constitutional Council not held from the Centre are the text layer of the decision PDFs the
+Council publishes (or, where that text layer is unusable, their text read by OCR, stated in each
+file's text_source) on https://www.cc.gov.lb, official texts reproduced with attribution (the Council states no
 licence). Spacing is normalised; the wording is unchanged. Rulings in personal-status, family,
 juvenile, sexual-offence, health and asylum cases are not published. Neither the Lebanese University
 nor the Constitutional Council endorses this repository.
